@@ -33,6 +33,7 @@
     margin: auto;
     padding: 0 8px;
   }
+  .logo { display: block; width: clamp(240px, 60vw, 460px); height: auto; margin: 0 0 36px; }
   .selo {
     font-size: .8rem;
     font-weight: 700;
@@ -44,10 +45,10 @@
   h1 {
     font-family: var(--serif);
     font-weight: 900;
-    font-size: clamp(3rem, 12vw, 6.5rem);
+    font-size: clamp(2.6rem, 9vw, 5.2rem);
     line-height: .98;
     letter-spacing: -0.015em;
-    margin: 0 0 12px;
+    margin: 0 0 28px;
     color: #fff;
   }
   h1 .amarelo { color: var(--amarelo); }
