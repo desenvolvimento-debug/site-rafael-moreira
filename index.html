@@ -8,94 +8,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,800;9..144,900&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
-<style>
-  :root {
-    --verde-escuro: #133a2e;
-    --verde: #1f5a45;
-    --verde-claro: #2e7d5b;
-    --amarelo: #f2b53f;
-    --laranja: #e8743b;
-    --creme: #faf5ec;
-    --texto: #f3efe6;
-    --serif: "Fraunces", Georgia, "Times New Roman", serif;
-    --sans: "Inter", "Helvetica Neue", Arial, sans-serif;
-  }
-  * { box-sizing: border-box; }
-  html, body { min-height: 100%; margin: 0; }
-  body {
-    background: var(--verde-escuro);
-    color: var(--texto);
-    font-family: var(--sans);
-    position: relative;
-    overflow-x: hidden;
-    min-height: 100vh;
-    display: flex;
-    padding: calc(40px + env(safe-area-inset-top, 0px)) 24px calc(40px + env(safe-area-inset-bottom, 0px));
-  }
-  .circulo { position: absolute; border-radius: 50%; pointer-events: none; }
-  .c1 { width: 520px; height: 520px; background: #1e5441; top: -120px; right: -140px; opacity: .8; }
-  .c2 { width: 640px; height: 640px; background: var(--verde); bottom: -320px; right: -200px; opacity: .55; }
-  .c3 { width: 150px; height: 150px; background: var(--laranja); bottom: 40px; left: -50px; }
-  main {
-    position: relative;
-    z-index: 1;
-    width: 100%;
-    max-width: 960px;
-    margin: auto;
-    padding: 0 8px;
-  }
-  .selo {
-    font-size: .8rem;
-    font-weight: 700;
-    letter-spacing: .22em;
-    text-transform: uppercase;
-    color: var(--amarelo);
-    margin: 0 0 28px;
-  }
-  h1 {
-    font-family: var(--serif);
-    font-weight: 900;
-    font-size: clamp(3rem, 12vw, 6.5rem);
-    line-height: .98;
-    letter-spacing: -0.015em;
-    margin: 0 0 12px;
-    color: #fff;
-  }
-  h1 .amarelo { color: var(--amarelo); }
-  .nome {
-    font-family: var(--serif);
-    font-weight: 800;
-    font-size: clamp(1.4rem, 4vw, 2rem);
-    color: var(--amarelo);
-    margin: 0 0 24px;
-  }
-  p.texto {
-    font-size: clamp(1.05rem, 2.6vw, 1.25rem);
-    line-height: 1.55;
-    max-width: 34em;
-    margin: 0 0 40px;
-    color: var(--texto);
-  }
-  p.texto strong { color: #fff; }
-  .links { display: flex; flex-wrap: wrap; gap: 12px; }
-  .links a {
-    display: inline-block;
-    padding: 14px 24px;
-    border-radius: 999px;
-    background: var(--laranja);
-    color: #fff;
-    font-weight: 700;
-    font-size: 1rem;
-    text-decoration: none;
-    transition: background .15s;
-  }
-  .links a.secundario { background: var(--amarelo); color: var(--verde-escuro); }
-  .links a:hover { background: #cf5f2a; }
-  .links a.secundario:hover { background: #dba02d; }
-  .links a:focus-visible { outline: 3px solid #fff; outline-offset: 3px; }
-  footer { margin-top: 56px; padding-top: 20px; border-top: 1px solid rgba(255,255,255,.18); font-size: .9rem; color: rgba(243,239,230,.75); }
-  @media (max-width: 600px) { .c1 { width: 340px; height: 340px; } .c2 { width: 420px; height: 420px; } }
-</style>
+<link rel="stylesheet" href="style.css">
 </head>
 <body>
 <div class="circulo c1"></div>
@@ -107,9 +20,7 @@
   <p class="nome">Rafael Moreira</p>
   <p class="texto">Do campo à feira, cuidando de quem produz. Estamos preparando o site. Enquanto isso, <strong>acompanhe o trabalho pelo Instagram</strong>.</p>
   <div class="links">
-    <!-- Troque os endereços abaixo pelos perfis reais. Para adicionar outro perfil, copie uma linha <a>. -->
-    <a href="https://www.instagram.com/PERFIL_1" target="_blank" rel="noopener">Instagram</a>
-    <a class="secundario" href="https://www.instagram.com/PERFIL_2" target="_blank" rel="noopener">Instagram da equipe</a>
+  <a href="https://www.instagram.com/raphaeltmoreiraoficial/" target="_blank" rel="noopener">Instagram</a>
   </div>
   <footer>Rio de Janeiro</footer>
 </main>
